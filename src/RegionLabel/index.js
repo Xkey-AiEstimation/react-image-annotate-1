@@ -1279,7 +1279,7 @@ export const RegionLabel = ({
     }
     const region_color = region.color
     const endpoint =
-      "https://htz91m7wz1.execute-api.us-east-2.amazonaws.com/default/xkey-lambda-project-ocr"
+      "https://e5esala0a3.execute-api.us-east-2.amazonaws.com/default/xkey-lambda-project-ocr"
     const json_data = {
       image_urls: imageSrcs, // TODO: get all image urls from params
       image_url: imageSrc,
@@ -1372,7 +1372,7 @@ export const RegionLabel = ({
     }
     const region_color = region.color
     const endpoint =
-      "https://hpuopkqtqb.execute-api.us-east-2.amazonaws.com/default/xkey-lambda-ocr-arbiter"
+      "https://s8a09oiom1.execute-api.us-east-2.amazonaws.com/default/xkey-lambda-ocr-arbiter"
     const json_data = {
       image_url: imageSrc,
       page_index: page_properties["page_index"],
